@@ -592,6 +592,72 @@
       color: var(--text-dim);
     }
 
+    /* ── CERTIFICATIONS ── */
+    #certifications { background: var(--bg); }
+    .certs-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-bottom: 32px;
+    }
+    @media (max-width: 860px) { .certs-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 540px) { .certs-grid { grid-template-columns: 1fr; } }
+
+    .cert-card {
+      background: var(--bg-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+      opacity: 0;
+      transform: translateY(16px);
+    }
+    .cert-card.visible { opacity: 1; transform: translateY(0); }
+    .cert-card:hover {
+      border-color: rgba(37,99,235,0.35);
+      transform: translateY(-3px);
+      box-shadow: 0 8px 28px rgba(0,0,0,0.25);
+    }
+    .cert-icon {
+      width: 32px;
+      height: 32px;
+      background: rgba(37,99,235,0.1);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 4px;
+      flex-shrink: 0;
+    }
+    .cert-name {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text);
+      line-height: 1.4;
+    }
+    .cert-meta {
+      font-size: 12px;
+      color: var(--text-dim);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .cert-year {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--blue-light);
+      background: rgba(37,99,235,0.1);
+      border-radius: 100px;
+      padding: 2px 9px;
+    }
+    .certs-cta {
+      display: flex;
+      justify-content: center;
+    }
+
     /* ── SCROLL REVEAL UTILITY ── */
     .reveal {
       opacity: 0;
@@ -664,6 +730,7 @@
     <li><a href="#about">About</a></li>
     <li><a href="#experience">Experience</a></li>
     <li><a href="#projects">Projects</a></li>
+    <li><a href="#certifications">Certifications</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
 </nav>
@@ -995,13 +1062,87 @@
   </div>
 </section>
 
+<!-- ── CERTIFICATIONS ── -->
+<section id="certifications">
+  <div class="section-label reveal">Certifications</div>
+  <h2 class="reveal reveal-delay-1">Credentials &amp; learning.</h2>
+  <div class="section-divider reveal reveal-delay-2"></div>
+
+  <div class="certs-grid">
+
+    <div class="cert-card">
+      <div class="cert-icon">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+      </div>
+      <div class="cert-name">Product Analytics Micro-Certification (PAC)</div>
+      <div class="cert-meta"><span>Product School</span><span class="cert-year">2024</span></div>
+    </div>
+
+    <div class="cert-card">
+      <div class="cert-icon">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+      </div>
+      <div class="cert-name">Project Management Professional Certificate</div>
+      <div class="cert-meta"><span>Google</span><span class="cert-year">2024</span></div>
+    </div>
+
+    <div class="cert-card">
+      <div class="cert-icon">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+      </div>
+      <div class="cert-name">Entry-Level Product Management Certificate</div>
+      <div class="cert-meta"><span>Certificate of Completion</span><span class="cert-year">2022</span></div>
+    </div>
+
+    <div class="cert-card">
+      <div class="cert-icon">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+      </div>
+      <div class="cert-name">Oracle 12C SQL Fundamentals &amp; CompTIA A+</div>
+      <div class="cert-meta"><span>Oracle / CompTIA</span><span class="cert-year">2022</span></div>
+    </div>
+
+    <div class="cert-card">
+      <div class="cert-icon">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+      </div>
+      <div class="cert-name">Java SE8 OCA &amp; OCP, CompTIA A+</div>
+      <div class="cert-meta"><span>Oracle / CompTIA</span><span class="cert-year">2022</span></div>
+    </div>
+
+    <div class="cert-card">
+      <div class="cert-icon">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+      </div>
+      <div class="cert-name">Installing &amp; Configuring Windows 10 Client</div>
+      <div class="cert-meta"><span>Microsoft</span><span class="cert-year">2022</span></div>
+    </div>
+
+    <div class="cert-card">
+      <div class="cert-icon">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      </div>
+      <div class="cert-name">Soft-Skills Training</div>
+      <div class="cert-meta"><span>Jobberman</span><span class="cert-year">2022</span></div>
+    </div>
+
+  </div>
+
+  <div class="certs-cta reveal">
+    <a href="https://drive.google.com/drive/folders/1YIERiVeGTfePmav1aeQWGNjYys5DKXhc?usp=sharing" target="_blank" rel="noopener" class="btn btn-secondary">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      View All Certificates
+    </a>
+  </div>
+</section>
+
 <!-- ── CONTACT ── -->
 <section id="contact">
   <div class="contact-inner">
     <div class="section-label reveal">Contact</div>
     <h2 class="reveal reveal-delay-1">Let's build something.</h2>
     <p class="contact-sub reveal reveal-delay-2">
-      Open to senior PM roles, fractional product work, and partnerships with companies building in fintech, AI, and emerging markets. Based in Lagos. Available globally.
+      Open to mid-level and senior PM roles, Product Owner, Project Manager, and Business Analyst positions. Currently pursuing a Masters in Data Analytics. Available for fractional work and partnerships in fintech, AI, and emerging markets. Based in Lagos. Available globally.
     </p>
     <div class="contact-links reveal reveal-delay-3">
       <a href="mailto:oluwadarasimiezekiel@gmail.com" class="contact-row">
@@ -1135,7 +1276,7 @@
 
   // ── SCROLL REVEAL ──
   (function () {
-    const targets = document.querySelectorAll('.reveal, .timeline-entry, .project-card');
+    const targets = document.querySelectorAll('.reveal, .timeline-entry, .project-card, .cert-card');
     const io = new IntersectionObserver((entries) => {
       entries.forEach(e => {
         if (e.isIntersecting) {
