@@ -608,6 +608,48 @@
 
     /* Hero is always visible */
     #hero .hero-content { opacity: 1; transform: none; }
+
+    /* ── HERO LAYOUT WITH AVATAR ── */
+    .hero-inner {
+      display: flex;
+      align-items: center;
+      gap: 64px;
+      width: 100%;
+    }
+    .hero-content { flex: 1; min-width: 0; }
+    .hero-avatar-wrap {
+      flex-shrink: 0;
+      width: 260px;
+      position: relative;
+    }
+    .hero-avatar-wrap::before {
+      content: '';
+      position: absolute;
+      inset: -4px;
+      border-radius: 50%;
+      background: conic-gradient(from 0deg, var(--blue), transparent 60%, var(--blue));
+      animation: spin-ring 8s linear infinite;
+      opacity: 0.5;
+    }
+    @keyframes spin-ring {
+      to { transform: rotate(360deg); }
+    }
+    .hero-avatar {
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: top center;
+      border: 3px solid var(--bg);
+      position: relative;
+      z-index: 1;
+      display: block;
+    }
+    @media (max-width: 900px) {
+      .hero-inner { flex-direction: column-reverse; gap: 32px; }
+      .hero-avatar-wrap { width: 160px; }
+      .hero-avatar { width: 160px; height: 160px; }
+    }
   </style>
 </head>
 <body>
@@ -632,21 +674,26 @@
     <canvas id="particles"></canvas>
     <div class="hero-gradient"></div>
   </div>
-  <div class="hero-content">
-    <div class="hero-badge">Lagos, Nigeria · Available Globally</div>
-    <h1>I build AI-powered products<br>that work in the <span class="accent">real world.</span></h1>
-    <p class="hero-sub">
-      Product Manager with 4+ years shipping fintech, payments, and AI infrastructure across Nigerian, UK, and U.S. markets. I own products end to end — from zero to launch to scale.
-    </p>
-    <div class="hero-cta">
-      <a href="#projects" class="btn btn-primary">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
-        See My Work
-      </a>
-      <a href="#contact" class="btn btn-secondary">
-        Get In Touch
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-      </a>
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-badge">Lagos, Nigeria · Available Globally</div>
+      <h1>I build AI-powered products<br>that work in the <span class="accent">real world.</span></h1>
+      <p class="hero-sub">
+        Product Manager with 4+ years shipping fintech, payments, and AI infrastructure across Nigerian, UK, and U.S. markets. I own products end to end — from zero to launch to scale.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          See My Work
+        </a>
+        <a href="#contact" class="btn btn-secondary">
+          Get In Touch
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero-avatar-wrap">
+      <img src="avatar.jpg" alt="Ezekiel Dada" class="hero-avatar" />
     </div>
   </div>
 </section>
