@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ezekiel Dada — Product Manager & AI Builder</title>
+  <title>Ezekiel Dada — Product Manager & AI Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
@@ -592,6 +592,22 @@
       color: var(--text-dim);
     }
 
+    /* ── CODING ── */
+    #coding { background: var(--bg); }
+    .coding-intro {
+      color: var(--text-muted);
+      font-size: 15.5px;
+      line-height: 1.8;
+      max-width: 720px;
+      margin-bottom: 48px;
+    }
+    .card-link.disabled {
+      color: var(--text-dim);
+      cursor: default;
+      pointer-events: none;
+    }
+    .card-link.disabled:hover { color: var(--text-dim); gap: 6px; }
+
     /* ── CERTIFICATIONS ── */
     #certifications { background: var(--bg); }
     .certs-grid {
@@ -730,6 +746,7 @@
     <li><a href="#about">About</a></li>
     <li><a href="#experience">Experience</a></li>
     <li><a href="#projects">Projects</a></li>
+    <li><a href="#coding">Coding</a></li>
     <li><a href="#certifications">Certifications</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
@@ -746,7 +763,7 @@
       <div class="hero-badge">Lagos, Nigeria · Available Globally</div>
       <h1>I build the right products<br>for the right users, <span class="accent">the right way.</span></h1>
       <p class="hero-sub">
-        Product Manager with 4+ years shipping fintech, payments, and AI infrastructure across Nigerian, UK, and U.S. markets. I own products end to end — from zero to launch to scale.
+        Product Manager and AI Engineer with 4+ years shipping fintech, payments, and AI infrastructure across Nigerian, UK, and U.S. markets. I write the spec and the code — owning products end to end, from architecture to launch to scale.
       </p>
       <div class="hero-cta">
         <a href="#projects" class="btn btn-primary">
@@ -1037,6 +1054,150 @@
   </div>
 </section>
 
+<!-- ── CODING ── -->
+<section id="coding">
+  <div class="section-label reveal">Coding</div>
+  <h2 class="reveal reveal-delay-1">What I build.</h2>
+  <div class="section-divider reveal reveal-delay-2"></div>
+  <p class="coding-intro reveal reveal-delay-2">
+    I use Claude Code and Cursor as primary development tools to build and ship production AI systems. I practice context engineering, prompt iteration, and AI-assisted debugging. I know when to trust AI output and when to challenge it.
+  </p>
+
+  <div class="projects-grid">
+
+    <div class="project-card">
+      <div class="card-top">
+        <div class="card-name">Qubiclo</div>
+      </div>
+      <p class="card-tagline">AI-powered insurance platform automating health insurance claims for African HMOs using a RAG pipeline and the Claude API</p>
+      <div class="card-footer">
+        <div class="card-tags">
+          <span class="card-tag">Python</span>
+          <span class="card-tag">FastAPI</span>
+          <span class="card-tag">PostgreSQL</span>
+          <span class="card-tag">pgvector</span>
+          <span class="card-tag">Claude API</span>
+          <span class="card-tag">Docker</span>
+        </div>
+        <a href="https://qubiclo.com" target="_blank" rel="noopener" class="card-link">
+          Visit Site
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="card-top">
+        <div class="card-name">diGiBiz</div>
+      </div>
+      <p class="card-tagline">Multi-tenant B2B SaaS platform covering CRM, email marketing automation, and a complete ERP inventory system</p>
+      <div class="card-footer">
+        <div class="card-tags">
+          <span class="card-tag">TypeScript</span>
+          <span class="card-tag">NestJS</span>
+          <span class="card-tag">Next.js</span>
+          <span class="card-tag">PostgreSQL</span>
+          <span class="card-tag">Redis</span>
+          <span class="card-tag">BullMQ</span>
+          <span class="card-tag">AWS S3</span>
+          <span class="card-tag">Prisma</span>
+        </div>
+        <a href="https://crm.radiantdigilog.com" target="_blank" rel="noopener" class="card-link">
+          Visit Site
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="card-top">
+        <div class="card-name">Shot by Shiks</div>
+      </div>
+      <p class="card-tagline">Photography portfolio and client proofing platform with server-side watermarking and protected image delivery</p>
+      <div class="card-footer">
+        <div class="card-tags">
+          <span class="card-tag">Next.js</span>
+          <span class="card-tag">Supabase</span>
+          <span class="card-tag">TypeScript</span>
+          <span class="card-tag">Sharp</span>
+        </div>
+        <a href="https://shotbyshiks.com" target="_blank" rel="noopener" class="card-link">
+          Visit Site
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="card-top">
+        <div class="card-name">PM's Best Friend</div>
+      </div>
+      <p class="card-tagline">AI agent that autonomously tests web applications like a real user, verifies canary account data isolation, and writes findings in the PM's own backlog style</p>
+      <div class="card-footer">
+        <div class="card-tags">
+          <span class="card-tag">TypeScript</span>
+          <span class="card-tag">Node.js</span>
+          <span class="card-tag">Playwright</span>
+          <span class="card-tag">PostgreSQL</span>
+          <span class="card-tag">BullMQ</span>
+          <span class="card-tag">Claude API</span>
+        </div>
+        <span class="card-link disabled">Coming Soon</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="card-top">
+        <div class="card-name">Continent Pathways</div>
+      </div>
+      <p class="card-tagline">Pan-African education and mobility platform helping African youth pursue cross-border schooling and employment</p>
+      <div class="card-footer">
+        <div class="card-tags">
+          <span class="card-tag">React 19</span>
+          <span class="card-tag">TanStack Router</span>
+          <span class="card-tag">Supabase</span>
+          <span class="card-tag">Tailwind CSS</span>
+          <span class="card-tag">Paystack</span>
+        </div>
+        <span class="card-link disabled">Coming Soon</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="card-top">
+        <div class="card-name">Jarvis</div>
+      </div>
+      <p class="card-tagline">Personal AI assistant with voice input and output, persistent memory, and tool calling capabilities</p>
+      <div class="card-footer">
+        <div class="card-tags">
+          <span class="card-tag">Python</span>
+          <span class="card-tag">FastAPI</span>
+          <span class="card-tag">Claude API</span>
+          <span class="card-tag">Whisper</span>
+          <span class="card-tag">DigitalOcean</span>
+        </div>
+        <span class="card-link disabled">Coming Soon</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="card-top">
+        <div class="card-name">Evertown</div>
+      </div>
+      <p class="card-tagline">Social fantasy life simulator Roblox game built using the Roblox Studio MCP integration with Claude Code</p>
+      <div class="card-footer">
+        <div class="card-tags">
+          <span class="card-tag">Lua</span>
+          <span class="card-tag">Roblox Studio</span>
+          <span class="card-tag">Claude Code MCP</span>
+        </div>
+        <span class="card-link disabled">Coming Soon</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
 <!-- ── CERTIFICATIONS ── -->
 <section id="certifications">
   <div class="section-label reveal">Certifications</div>
@@ -1117,7 +1278,7 @@
     <div class="section-label reveal">Contact</div>
     <h2 class="reveal reveal-delay-1">Let's build something.</h2>
     <p class="contact-sub reveal reveal-delay-2">
-      Open to mid-level and senior PM roles, Product Owner, Project Manager, and Business Analyst positions. Currently pursuing a Masters in Data Analytics. Available for fractional work and partnerships in fintech, AI, and emerging markets. Based in Lagos. Available globally.
+      Open to mid-level and senior PM roles, Product Owner, Project Manager, Business Analyst, and AI Engineer positions. Currently pursuing a Masters in Data Analytics. Available for fractional work and partnerships in fintech, AI, and emerging markets. Based in Lagos. Available globally.
     </p>
     <div class="contact-links reveal reveal-delay-3">
       <a href="mailto:oluwadarasimiezekiel@gmail.com" class="contact-row">
